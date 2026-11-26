@@ -37,7 +37,7 @@ jobs:
       - name: Sync Capacitor Android project
         run: npx cap sync android
       - name: Build debug APK
-        run: ./gradlew assembleDebug
+        run: bash gradlew assembleDebug
         working-directory: android
       - name: Prepare APK
         run: cp android/app/build/outputs/apk/debug/app-debug.apk kudeli-seshagiri-portfolio.apk

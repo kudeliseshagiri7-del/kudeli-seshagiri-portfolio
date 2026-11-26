@@ -142,7 +142,7 @@ function Hero() {
         <div className="hero-visual reveal">
           <div className="photo-halo"></div>
           <div className="photo-frame">
-            <img src={`${baseUrl}profile.png`} alt="Portrait of Kudeli Seshagiri" />
+            <img src={`${baseUrl}profile.jpg`} alt="Portrait of Kudeli Seshagiri" fetchpriority="high" decoding="async" />
           </div>
           <div className="floating-card floating-top"><Sparkles size={17} /><span>Always learning</span></div>
           <div className="floating-card floating-bottom"><Code2 size={18} /><span>Building for the web</span></div>

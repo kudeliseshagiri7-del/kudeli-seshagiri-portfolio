@@ -1,5 +1,8 @@
 {
   "appId": "com.kudeliseseshagiri.portfolio",
   "appName": "Kudeli Seshagiri",
-  "webDir": "dist"
+  "webDir": "dist",
+  "android": {
+    "zoomEnabled": true
+  }
 }

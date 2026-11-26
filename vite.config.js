@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: "autoUpdate",
-      includeAssets: ["profile.png", "resume.pdf"],
+      includeAssets: ["profile.jpg", "resume.pdf"],
       manifest: {
         name: "Kudeli Seshagiri Portfolio",
         short_name: "Kudeli Portfolio",

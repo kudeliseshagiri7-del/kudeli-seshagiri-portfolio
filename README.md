@@ -27,8 +27,11 @@ npm run preview
 
 - **PWA:** Open the GitHub Pages URL in Chrome on Android and choose **Install app** (or **Add to Home screen**) from the browser menu. Once installed, the portfolio shell and assets are available offline.
 - **APK:** Download the latest Android APK from the [GitHub Releases page](https://github.com/kudeliseshagiri7-del/kudeli-seshagiri-portfolio/releases/latest). You can share the APK file or its release link with others. Android may ask each person to allow installs from their browser or file manager.
+- **Zoom:** Pinch to zoom in the Android app or browser; the app keeps the page responsive while zoomed.
 
 The APK is built in GitHub Actions. A `v*` tag publishes a release; the `build:android` script creates its local web bundle.
+
+The portfolio is a static site served from GitHub Pages, so visits do not depend on a per-user application server or database. The PWA caches its app shell for repeat visits and offline use. Actual capacity and availability remain subject to GitHub Pages' service limits.
 
 ## GitHub Pages deployment
 
@@ -39,7 +42,7 @@ After the first successful deployment, the site will be available at:
 `https://kudeliseshagiri7-del.github.io/kudeli-seshagiri-portfolio/`
 
 ## Personalize before publishing
-- Replace `public/profile.png` if you want to use a different portrait.
+- Replace `public/profile.jpg` if you want to use a different portrait.
 - Your uploaded resume is included as `public/resume.pdf` and the hero has a Download Resume link.
 - Replace the generic project descriptions with details about each project.
 - Update each project card's GitHub link to its exact repository URL when confirmed.

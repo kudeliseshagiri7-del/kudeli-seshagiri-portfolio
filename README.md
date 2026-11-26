@@ -3,7 +3,7 @@
 A responsive React portfolio built with Vite, React and plain CSS.
 
 ## Requirements
-- Node.js 18 or newer
+- Node.js 22 or newer
 - npm
 
 ## Run locally (Windows PowerShell)
@@ -22,6 +22,13 @@ Open the local URL printed by Vite (usually http://localhost:5173).
 npm run build
 npm run preview
 ```
+
+## Install on a phone
+
+- **PWA:** Open the GitHub Pages URL in Chrome on Android and choose **Install app** (or **Add to Home screen**) from the browser menu. Once installed, the portfolio shell and assets are available offline.
+- **APK:** Download the latest Android APK from the [GitHub Releases page](https://github.com/kudeliseshagiri7-del/kudeli-seshagiri-portfolio/releases/latest). You can share the APK file or its release link with others. Android may ask each person to allow installs from their browser or file manager.
+
+The APK is built in GitHub Actions. A `v*` tag publishes a release; the `build:android` script creates its local web bundle.
 
 ## GitHub Pages deployment
 

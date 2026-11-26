@@ -1,10 +1,38 @@
-import React, { useState } from "react"
+import React, { useEffect, useState } from "react"
 import {
   ArrowDown, ArrowUpRight, BriefcaseBusiness, Code2, Github, GraduationCap,
   Mail, Menu, Phone, X, ChevronRight, ExternalLink, Download, Sparkles
 } from "lucide-react";
 
 const baseUrl = import.meta.env.BASE_URL;
+
+function InstallPwaButton() {
+  const [installPrompt, setInstallPrompt] = useState(null);
+
+  useEffect(() => {
+    const handleInstallPrompt = (event) => {
+      event.preventDefault();
+      setInstallPrompt(event);
+    };
+
+    window.addEventListener("beforeinstallprompt", handleInstallPrompt);
+    return () => window.removeEventListener("beforeinstallprompt", handleInstallPrompt);
+  }, []);
+
+  if (!installPrompt) return null;
+
+  const installApp = async () => {
+    await installPrompt.prompt();
+    await installPrompt.userChoice;
+    setInstallPrompt(null);
+  };
+
+  return (
+    <button className="button button-secondary" type="button" onClick={installApp}>
+      <Download size={16} /> Install App
+    </button>
+  );
+}
 
 const skills = [
   { name: "HTML", mark: "5", kind: "html", category: "Markup" },
@@ -103,6 +131,8 @@ function Hero() {
             <a className="button button-primary" href="#projects">Explore My Work <ArrowUpRight size={17} /></a>
             <a className="button button-secondary" href="#contact">Contact Me <ChevronRight size={17} /></a>
             <a className="button button-secondary" href={`${baseUrl}resume.pdf`} download="Kudeli_Seshagiri_Resume.pdf"><Download size={16} /> Download Resume</a>
+            <a className="button button-secondary" href="https://github.com/kudeliseshagiri7-del/kudeli-seshagiri-portfolio/releases/latest/download/kudeli-seshagiri-portfolio.apk"><Download size={16} /> Download Android App</a>
+            <InstallPwaButton />
           </div>
           <div className="hero-social">
             <a href="https://github.com/kudeliseshagiri7-del" target="_blank" rel="noreferrer"><Github size={18} /> GitHub</a>

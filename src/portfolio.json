@@ -1,0 +1,321 @@
+{
+  "profile": {
+    "name": "Kudeli Seshagiri",
+    "title": "Python Full Stack Developer with AI and MERN Stack",
+    "initials": "KS",
+    "greeting": "Hello, I’m",
+    "badge": "Open to opportunities",
+    "introduction": "I build web apps with Python, React and Node.js. My recent work includes a voice-enabled chatbot that helps people find government schemes in Telugu and English.",
+    "photo": "profile.jpg",
+    "resume": "resume.pdf",
+    "androidUrl": "https://github.com/kudeliseshagiri7-del/kudeli-seshagiri-portfolio/releases/latest/download/kudeli-seshagiri-portfolio.apk",
+    "topCaption": "Python + AI",
+    "bottomCaption": "MERN Stack",
+    "caption": "DESIGN · DEVELOP · LEARN"
+  },
+  "about": {
+    "eyebrow": "A LITTLE ABOUT ME",
+    "title": "Curious mind.",
+    "highlight": "Creative builder.",
+    "description": "I studied commerce and worked at SBI General Insurance before moving into software development. I’m now training in full stack Python and AI with Datapro Institute through ITDA Paderu.",
+    "lead": "I like building tools that people can use in their own language.",
+    "caption": "FROM AN IDEA TO A WORKING APP",
+    "facts": [
+      {
+        "label": "EDUCATION",
+        "value": "B.Com, M.Com, B.Ed"
+      },
+      {
+        "label": "FOCUS",
+        "value": "Python, AI & MERN"
+      }
+    ]
+  },
+  "skills": {
+    "eyebrow": "WHAT I WORK WITH",
+    "title": "My",
+    "highlight": "Skills",
+    "description": "",
+    "items": [
+      {
+        "name": "Python",
+        "category": "Programming",
+        "mark": "Py",
+        "kind": "python"
+      },
+      {
+        "name": "FastAPI",
+        "category": "Python APIs",
+        "mark": "FA",
+        "kind": "green"
+      },
+      {
+        "name": "Flask",
+        "category": "Web framework",
+        "mark": "Fl",
+        "kind": "github"
+      },
+      {
+        "name": "REST APIs",
+        "category": "Integration",
+        "mark": "API",
+        "kind": "sql"
+      },
+      {
+        "name": "MongoDB",
+        "category": "Document database",
+        "mark": "M",
+        "kind": "green"
+      },
+      {
+        "name": "Express.js",
+        "category": "Web framework",
+        "mark": "Ex",
+        "kind": "github"
+      },
+      {
+        "name": "React.js",
+        "category": "UI library",
+        "mark": "R",
+        "kind": "react"
+      },
+      {
+        "name": "Node.js",
+        "category": "JavaScript runtime",
+        "mark": "N",
+        "kind": "green"
+      },
+      {
+        "name": "HTML",
+        "category": "Markup",
+        "mark": "5",
+        "kind": "html"
+      },
+      {
+        "name": "CSS",
+        "category": "Styling",
+        "mark": "3",
+        "kind": "css"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Programming",
+        "mark": "JS",
+        "kind": "javascript"
+      },
+      {
+        "name": "SQL",
+        "category": "Database queries",
+        "mark": "DB",
+        "kind": "sql"
+      },
+      {
+        "name": "Supabase",
+        "category": "Database & auth",
+        "mark": "S",
+        "kind": "green"
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "Relational database",
+        "mark": "Pg",
+        "kind": "python"
+      },
+      {
+        "name": "AI & ML",
+        "category": "Learning the basics",
+        "mark": "AI",
+        "kind": "sql"
+      },
+      {
+        "name": "Voice chatbots",
+        "category": "Speech input & output",
+        "mark": "VC",
+        "kind": "react"
+      },
+      {
+        "name": "Git",
+        "category": "Version control",
+        "mark": "Git",
+        "kind": "git"
+      },
+      {
+        "name": "GitHub",
+        "category": "Code hosting",
+        "mark": "GH",
+        "kind": "github"
+      },
+      {
+        "name": "Docker",
+        "category": "Containers",
+        "mark": "D",
+        "kind": "css"
+      },
+      {
+        "name": "VS Code",
+        "category": "Development tools",
+        "mark": "VS",
+        "kind": "python"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "SELECTED WORK",
+    "title": "My",
+    "highlight": "Projects",
+    "description": "",
+    "projectLabel": "PROJECT",
+    "websiteLabel": "View Website",
+    "codeLabel": "View Code",
+    "note": "Explore more of my work on GitHub",
+    "items": [
+      {
+        "name": "JanaSeva AI",
+        "description": "I built Budugu, the Telugu and English chatbot for our five-person team’s government schemes portal. People can ask by voice or text about eligibility, required documents and how to apply.",
+        "tags": "React.js, FastAPI, MongoDB, Web Speech API",
+        "url": "https://janasevaai.netlify.app/",
+        "codeUrl": "",
+        "art": "chat",
+        "artLabel": "BUDUGU  /  SCHEME ASSISTANT",
+        "image": ""
+      },
+      {
+        "name": "Thinandi · Online Food Ordering",
+        "description": "Browse dishes by category, search the menu and add items to a cart. The search also finds close matches when a dish name is misspelled.",
+        "tags": "HTML, CSS, JavaScript",
+        "url": "https://thinandi.netlify.app/",
+        "codeUrl": "https://github.com/kudeliseshagiri7-del/online_food_order",
+        "art": "food",
+        "artLabel": "FOOD ORDERING",
+        "image": ""
+      },
+      {
+        "name": "Tribal Udaan",
+        "description": "A learning and exam preparation portal where students can search courses, find study materials, take quizzes and track their progress.",
+        "tags": "HTML, CSS, JavaScript",
+        "url": "",
+        "codeUrl": "https://github.com/kudeliseshagiri7-del/TribalUdaan",
+        "art": "learning",
+        "artLabel": "STUDENT PORTAL",
+        "image": ""
+      },
+      {
+        "name": "Sunrisex",
+        "description": "",
+        "tags": "Netlify",
+        "url": "https://sunrisex.netlify.app/",
+        "codeUrl": "",
+        "art": "web",
+        "artLabel": "WEB PROJECT",
+        "image": ""
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "MY JOURNEY",
+    "title": "Work",
+    "highlight": "Experience",
+    "description": "",
+    "items": [
+      {
+        "role": "Tehsil Associate",
+        "company": "SBI General Insurance",
+        "dates": "15 OCT 2024 — 27 AUG 2026",
+        "description": "Coordinated insurance paperwork, followed up with customers and maintained records at the tehsil office.",
+        "caption": "CAREER JOURNEY",
+        "years": "2024 — 2026"
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "ACADEMIC BACKGROUND",
+    "title": "My",
+    "highlight": "Education",
+    "description": "",
+    "items": [
+      {
+        "degree": "Bachelor of Education (B.Ed)",
+        "institution": "Ushodaya College of Education",
+        "dates": "2024",
+        "grade": "CGPA 8.74 / 10"
+      },
+      {
+        "degree": "Master of Commerce (M.Com)",
+        "institution": "Dr. V.S. Krishna Government Degree College (Autonomous), Visakhapatnam",
+        "dates": "Andhra University · April 2022",
+        "grade": "CGPA 7.18 / 10 · First Class with Distinction"
+      },
+      {
+        "degree": "Bachelor of Commerce (B.Com)",
+        "institution": "Dr. V.S. Krishna Government Degree College (Autonomous), Visakhapatnam",
+        "dates": "Andhra University · 2020",
+        "grade": "CGPA 8.74 / 10"
+      }
+    ]
+  },
+  "training": {
+    "items": [
+      {
+        "name": "Full Stack Python & AI Development",
+        "eyebrow": "PROFESSIONAL TRAINING",
+        "description": "Conducted by ITDA Paderu · Training delivered by Datapro Institute",
+        "status": "Currently pursuing",
+        "mark": "AI"
+      }
+    ]
+  },
+  "extra": {
+    "items": []
+  },
+  "contact": {
+    "eyebrow": "LET’S CONNECT",
+    "title": "Have a project",
+    "highlight": "in mind?",
+    "description": "I’m open to full stack roles and collaborations. Send me a message about what you’re building.",
+    "emailButton": "Send Me an Email",
+    "items": [
+      {
+        "label": "Email",
+        "type": "Email",
+        "value": "kudeliseshagiri@gmail.com",
+        "url": ""
+      },
+      {
+        "label": "Phone",
+        "type": "Phone",
+        "value": "+91 9494085166",
+        "url": ""
+      },
+      {
+        "label": "GitHub",
+        "type": "GitHub",
+        "value": "kudeliseshagiri7-del",
+        "url": "https://github.com/kudeliseshagiri7-del"
+      },
+      {
+        "label": "LinkedIn",
+        "type": "Link",
+        "value": "Kudeli Seshagiri",
+        "url": "https://www.linkedin.com/in/kudeli-seshagiri-164160250"
+      }
+    ]
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "contact": "Contact",
+    "talk": "Let’s Talk",
+    "work": "Explore My Work",
+    "message": "Contact Me",
+    "resumeButton": "Download Resume",
+    "androidButton": "Download Android App",
+    "install": "Install App",
+    "scroll": "Scroll to explore",
+    "footer": "Designed & built with care.",
+    "back": "Back to top ↑"
+  }
+}
